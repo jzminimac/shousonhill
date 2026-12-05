@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shouson Hill</title>
+    <title>The Ascent of Man</title>
     <style>
         :root {
             --bg: #fafaf8;
@@ -338,6 +338,46 @@
             line-height: 1.4;
         }
 
+        /* 思想精华 */
+        .essence-card {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            padding: 20px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+            margin-bottom: 14px;
+            text-decoration: none;
+            color: var(--text);
+            display: block;
+            transition: all 0.2s;
+        }
+        .essence-card:hover {
+            box-shadow: var(--shadow-hover);
+            transform: translateY(-1px);
+            border-color: var(--accent);
+        }
+        .essence-card .tag {
+            display: inline-block;
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: var(--accent);
+            background: var(--accent-light);
+            padding: 2px 9px;
+            border-radius: 10px;
+            margin-bottom: 8px;
+        }
+        .essence-card h4 {
+            font-size: 1.05rem;
+            font-weight: 600;
+            margin-bottom: 6px;
+            line-height: 1.5;
+        }
+        .essence-card .mp-meta {
+            font-size: 0.82rem;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
         /* WeChat MP */
         .mp-section .mp-card {
             background: var(--card-bg);
@@ -417,7 +457,7 @@
 <body>
 
 <header>
-    <h1>Shouson Hill</h1>
+    <h1>The Ascent of Man</h1>
     <p class="subtitle">Curiosity-driven · Builder at heart</p>
 </header>
 
@@ -425,6 +465,7 @@
     <a href="#about">About</a>
     <a href="#books">Bookshelf</a>
     <a href="#youtube">YouTube</a>
+    <a href="#essence">思想精华</a>
     <a href="#wechat">公众号</a>
 </nav>
 
@@ -434,7 +475,7 @@
         <h2><span class="icon">👋</span> About</h2>
         <div class="intro-text">
             <p>
-                欢迎来到 Shouson Hill —— 我在互联网上的一角。我对市场如何运作、AI 如何重塑世界、
+                欢迎来到 The Ascent of Man —— 我在互联网上的一角。我对市场如何运作、AI 如何重塑世界、
                 以及推动进步的思想充满好奇——从 David Deutsch 的认识论到 Taleb 的 skin-in-the-game 哲学。
             </p>
             <p>
@@ -505,6 +546,24 @@
         </div>
     </section>
 
+    <!-- 思想精华 -->
+    <section id="essence">
+        <h2><span class="icon">💡</span> 思想精华</h2>
+        <p style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 20px;">
+            值得完整读完的长文，写成可直接阅读的网页版。
+        </p>
+        <a href="yeo/yeo-harvard-part1.html" class="essence-card">
+            <span class="tag">上篇</span>
+            <h4>杨荣文在哈佛（上）：中国，美国，和未来的可能性</h4>
+            <p class="mp-meta">2025 S.T. Lee Lecture · 哈佛肯尼迪学院 · 2025-10-09 ｜ 美国在衰落吗、亚洲怎么看中国、中国是什么样的力量。</p>
+        </a>
+        <a href="yeo/yeo-harvard-part2.html" class="essence-card">
+            <span class="tag">下篇</span>
+            <h4>杨荣文在哈佛（下）：技术、朝贡与小国的活法</h4>
+            <p class="mp-meta">同一场讲座的问答 ｜ 技术会不会改变平衡、朝贡体系、全球治理倡议，以及小国怎么主动推动均衡。</p>
+        </a>
+    </section>
+
     <!-- WeChat 公众号 -->
     <section id="wechat" class="mp-section">
         <h2><span class="icon">✍️</span> 公众号 · 真实世界的脉络</h2>
@@ -536,7 +595,7 @@
 </main>
 
 <footer>
-    <p>Shouson Hill · Built with curiosity</p>
+    <p>The Ascent of Man · Built with curiosity</p>
 </footer>
 
 <!-- Book Detail Modal -->
